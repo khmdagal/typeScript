@@ -72,4 +72,18 @@ let data: MyRecord = {
     experience: 3
 }
 
-console.log(data)
+//console.log(data)
+
+
+
+// ==== Working with Enums ====
+// enum Role {
+//     Admin = 'Admin',
+//     User =  'User',
+//     Guest = 'Guest'
+// }   
+
+// let userRole: Role = Role.Admin
+//console.log(userRole) ===>> error SyntaxError [ERR_UNSUPPORTED_TYPESCRIPT_SYNTAX]: TypeScript enum is not supported in strip-only mode
+//  following the tutorial but run into error because of the enum and typecript issues.
+
